@@ -1,0 +1,6 @@
+{
+  "name": "The Asch Experiment: A Modern Replication",
+  "description": "An interactive web app that replicates Solomon Asch’s famous conformity experiments. Participants complete simple perceptual tasks alongside a group of AI peers to observe the effects of social pressure on individual judgment.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
